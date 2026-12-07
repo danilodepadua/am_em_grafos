@@ -1,0 +1,10 @@
+* text=auto
+*.npz binary
+*.pt binary
+*.ply binary
+*.stl binary
+*.glb binary
+*.png binary
+*.pdf binary
+*.docx binary
+*.pptx binary

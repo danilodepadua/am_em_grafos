@@ -1,0 +1,7 @@
+# Dependências mínimas (testado com Python 3.12, CPU)
+numpy>=1.26
+scipy>=1.11
+torch>=2.2
+matplotlib>=3.8
+pyyaml>=6.0
+requests>=2.31

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.part
+.venv/
+# dados brutos e derivados são reproduzíveis (python run.py download/build)
+data/raw/
+data/processed/
+outputs/quick/
+node_modules/
+.env
+.vscode/
+.idea/
+# entregas (relatório e pôster) fora do repositório por enquanto
+entrega/

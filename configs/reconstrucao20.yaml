@@ -1,0 +1,28 @@
+# Cenário "reconstrução parcial": conhece-se ~80% da caverna e é preciso
+# reconstruir só os ~20% restantes (no cenário padrão são 50%).
+# Usa os mesmos grafos do default.yaml; saídas em outputs/reconstrucao20.
+#
+#   python run.py --config configs/reconstrucao20.yaml train            # modelo especializado
+#   python run.py --config configs/reconstrucao20.yaml evaluate         # avaliação a 80% observado
+#   python run.py --config configs/reconstrucao20.yaml compare-fracs    # 50/60/70/80% lado a lado
+inherit: default.yaml
+
+paths:
+  outputs_dir: outputs/reconstrucao20
+
+train:
+  observed_frac: [0.7, 0.9]   # o treino vê só trechos grandes (faltam 10–30% da caverna)
+  val_observed_frac: 0.8      # escolha do melhor checkpoint no cenário-alvo
+
+evaluate:
+  observed_frac: 0.8
+  masks_per_cave: 6
+
+compare:
+  fracs: [0.5, 0.6, 0.7, 0.8]
+  splits: [test]
+  masks_per_cave: 6
+  maps: true
+  models:
+    "modelo geral (treino 25–85%)": outputs/checkpoints/model.pt
+    "modelo especializado (treino 70–90%)": outputs/reconstrucao20/checkpoints/model.pt

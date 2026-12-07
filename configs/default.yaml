@@ -1,0 +1,55 @@
+# Configuração padrão do projeto am_em_grafos (previsão/reconstrução de cavernas em grafos)
+# Todos os caminhos são relativos à raiz do projeto.
+
+seed: 42
+
+paths:
+  catalog: data/catalog/caves.csv
+  raw_dir: data/raw
+  graphs_dir: data/processed/graphs
+  outputs_dir: outputs
+
+download:
+  max_mb: 90            # ignora arquivos maiores que isso (alguns modelos têm 130–150 MB)
+  timeout_s: 120
+
+graph:
+  max_faces: 60000      # malhas são decimadas (vertex clustering) até no máximo isso
+  min_component_faces: 30   # componentes conexas menores são descartadas como ruído
+  target_nodes: 256     # nº alvo de nós (patches) por caverna -> define o espaçamento s
+  points_per_node: 48   # pontos amostrados por patch (nuvem de pontos)
+  prox_radius: 0.35     # raio (em unidades de s) para arestas de proximidade entre patches
+  prox_max_centroid: 2.5  # só cria aresta de proximidade se centróides < isso * s
+
+synthetic:
+  n_caves: 400
+  n_val: 40
+
+train:
+  epochs: 40
+  batch_graphs: 8
+  masks_per_graph: 2
+  lr: 0.001
+  weight_decay: 0.0001
+  hidden: 128
+  layers: 6
+  slots: 4
+  real_weight: 3.0      # cavernas reais são amostradas com peso maior que as sintéticas
+  observed_frac: [0.25, 0.85]
+  use_env: true
+  num_threads: 4
+
+reconstruct:
+  frontier_threshold: 0.5
+  slot_threshold: 0.5
+  merge_radius: 0.6     # em unidades de s
+  link_radius: 1.1      # em unidades de s
+  max_steps: 25
+  max_growth: 3.0       # no máximo 3x o nº de nós observados
+  points_per_new_node: 48
+
+evaluate:
+  observed_frac: 0.5
+  masks_per_cave: 3
+  match_radius: 1.0     # em unidades de s
+  map_caves: 3

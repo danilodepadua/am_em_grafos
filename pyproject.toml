@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cavegraph"
+version = "0.1.0"
+description = "Previsão e reconstrução de cavernas a partir de grafos topológicos (TopTri) e nuvens de pontos com GNN condicionada ao ambiente"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "torch>=2.2", "matplotlib>=3.8", "pyyaml>=6.0", "requests>=2.31"]
+
+[project.scripts]
+cavegraph = "cavegraph.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

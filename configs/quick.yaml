@@ -1,0 +1,22 @@
+# Configuração rápida (teste de fumaça do pipeline inteiro em poucos minutos).
+# Herda de default.yaml e sobrescreve apenas o que está aqui.
+inherit: default.yaml
+
+paths:
+  graphs_dir: data/processed/graphs_quick
+  outputs_dir: outputs/quick
+
+download:
+  max_mb: 5
+
+graph:
+  target_nodes: 128
+
+synthetic:
+  n_caves: 60
+  n_val: 8
+
+train:
+  epochs: 5
+  hidden: 64
+  layers: 3

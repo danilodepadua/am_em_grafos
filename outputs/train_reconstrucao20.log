@@ -1,0 +1,41 @@
+Treino [model]: observado 70%–90% (val 80%), 394 grafos (34 reais), val 42, 116 passos/época, 1398k parâmetros
+  ép   1 | treino 3.100 | val 2.616 | AUC fronteira 0.676 | desloc 0.316 | 145s *
+  ép   2 | treino 2.550 | val 2.275 | AUC fronteira 0.821 | desloc 0.274 | 112s *
+  ép   3 | treino 2.111 | val 2.130 | AUC fronteira 0.913 | desloc 0.249 | 237s *
+  ép   4 | treino 2.013 | val 1.846 | AUC fronteira 0.931 | desloc 0.247 | 258s *
+  ép   5 | treino 1.806 | val 1.816 | AUC fronteira 0.942 | desloc 0.233 | 261s *
+  ép   6 | treino 1.744 | val 1.701 | AUC fronteira 0.945 | desloc 0.223 | 249s *
+  ép   7 | treino 1.636 | val 1.663 | AUC fronteira 0.957 | desloc 0.205 | 158s *
+  ép   8 | treino 1.562 | val 1.525 | AUC fronteira 0.963 | desloc 0.194 | 94s *
+  ép   9 | treino 1.474 | val 1.390 | AUC fronteira 0.976 | desloc 0.179 | 89s *
+  ép  10 | treino 1.468 | val 1.395 | AUC fronteira 0.976 | desloc 0.176 | 89s
+  ép  11 | treino 1.387 | val 1.382 | AUC fronteira 0.975 | desloc 0.170 | 91s *
+  ép  12 | treino 1.375 | val 1.486 | AUC fronteira 0.979 | desloc 0.168 | 85s
+  ép  13 | treino 1.360 | val 1.266 | AUC fronteira 0.985 | desloc 0.151 | 85s *
+  ép  14 | treino 1.305 | val 1.217 | AUC fronteira 0.987 | desloc 0.147 | 85s *
+  ép  15 | treino 1.299 | val 1.181 | AUC fronteira 0.987 | desloc 0.143 | 85s *
+  ép  16 | treino 1.261 | val 1.179 | AUC fronteira 0.990 | desloc 0.141 | 86s *
+  ép  17 | treino 1.242 | val 1.182 | AUC fronteira 0.987 | desloc 0.140 | 85s
+  ép  18 | treino 1.217 | val 1.130 | AUC fronteira 0.991 | desloc 0.133 | 85s *
+  ép  19 | treino 1.194 | val 1.122 | AUC fronteira 0.990 | desloc 0.130 | 83s *
+  ép  20 | treino 1.183 | val 1.144 | AUC fronteira 0.991 | desloc 0.134 | 85s
+  ép  21 | treino 1.192 | val 1.090 | AUC fronteira 0.992 | desloc 0.126 | 85s *
+  ép  22 | treino 1.177 | val 1.120 | AUC fronteira 0.990 | desloc 0.127 | 85s
+  ép  23 | treino 1.154 | val 1.093 | AUC fronteira 0.992 | desloc 0.124 | 86s
+  ép  24 | treino 1.152 | val 1.066 | AUC fronteira 0.993 | desloc 0.121 | 87s *
+  ép  25 | treino 1.121 | val 1.052 | AUC fronteira 0.994 | desloc 0.120 | 87s *
+  ép  26 | treino 1.108 | val 1.048 | AUC fronteira 0.993 | desloc 0.117 | 87s *
+  ép  27 | treino 1.102 | val 1.050 | AUC fronteira 0.993 | desloc 0.114 | 87s
+  ép  28 | treino 1.090 | val 1.056 | AUC fronteira 0.993 | desloc 0.115 | 90s
+  ép  29 | treino 1.087 | val 1.016 | AUC fronteira 0.995 | desloc 0.112 | 86s *
+  ép  30 | treino 1.072 | val 1.022 | AUC fronteira 0.995 | desloc 0.111 | 85s
+  ép  31 | treino 1.066 | val 1.016 | AUC fronteira 0.995 | desloc 0.110 | 85s *
+  ép  32 | treino 1.056 | val 1.026 | AUC fronteira 0.995 | desloc 0.109 | 85s
+  ép  33 | treino 1.050 | val 1.009 | AUC fronteira 0.995 | desloc 0.108 | 86s *
+  ép  34 | treino 1.047 | val 0.998 | AUC fronteira 0.995 | desloc 0.107 | 87s *
+  ép  35 | treino 1.049 | val 0.994 | AUC fronteira 0.995 | desloc 0.106 | 87s *
+  ép  36 | treino 1.059 | val 0.988 | AUC fronteira 0.995 | desloc 0.105 | 86s *
+  ép  37 | treino 1.032 | val 0.989 | AUC fronteira 0.995 | desloc 0.105 | 84s
+  ép  38 | treino 1.052 | val 0.991 | AUC fronteira 0.995 | desloc 0.105 | 80s
+  ép  39 | treino 1.049 | val 0.989 | AUC fronteira 0.995 | desloc 0.105 | 82s
+  ép  40 | treino 1.048 | val 0.989 | AUC fronteira 0.995 | desloc 0.105 | 82s
